@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Oasis Tech Solutions navigation prototype">
+  <title>Oasis Tech Solutions | Technology Solutions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Prototype shell: intentionally limited to the navigation experience. -->
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#" aria-label="Oasis Tech Solutions home">
+        <img src="oasis-tech-logo.png" alt="Oasis Tech Solutions">
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <div class="nav-item nav-item--dropdown">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="solutions-menu">
+            Solutions <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <div class="mega-menu" id="solutions-menu" hidden>
+            <div class="menu-heading">
+              <p class="eyebrow">WHAT WE DO</p>
+              <p>Technology that keeps your business moving.</p>
+            </div>
+            <div class="mega-columns">
+              <section class="menu-column">
+                <h2>ERP</h2>
+                <a href="#">ERP Overview</a><a href="#">Accounting</a><a href="#">HR &amp; Payroll</a>
+                <a href="#">Sales &amp; CRM</a><a href="#">Purchasing</a><a href="#">Inventory &amp; Warehouse</a>
+                <a href="#">Manufacturing</a><a href="#">Projects</a><a href="#">Asset Management</a>
+              </section>
+              <section class="menu-column">
+                <h2>IT Infrastructure</h2>
+                <a href="#">Networking &amp; Wireless</a><a href="#">Servers &amp; Storage</a>
+                <a href="#">Building-to-Building Connectivity</a><a href="#">Business Continuity &amp; Disaster Recovery</a>
+                <a href="#">IP Telephony</a>
+              </section>
+              <section class="menu-column">
+                <h2>Security</h2>
+                <a href="#">Cybersecurity</a><a href="#">Network Security &amp; Firewall</a>
+                <a href="#">Endpoint Security</a><a href="#">CCTV</a><a href="#">Access Control &amp; Biometrics</a>
+              </section>
+              <section class="menu-column">
+                <h2>Web &amp; Digital</h2>
+                <a href="#">Website Development</a><a href="#">Mobile Applications</a>
+                <a href="#">Cloud Email</a><a href="#">Cloud Backups</a>
+              </section>
+            </div>
+          </div>
+        </div>
+        <div class="nav-item nav-item--dropdown nav-item--industries">
+          <button class="nav-trigger" type="button" aria-expanded="false" aria-controls="industries-menu">
+            Industries <span class="chevron" aria-hidden="true"></span>
+          </button>
+          <div class="industries-menu" id="industries-menu" hidden>
+            <a href="#">Logistics</a><a href="#">Engineering &amp; Construction</a><a href="#">Oil &amp; Gas</a>
+            <a href="#">Real Estate</a><a href="#">Retail &amp; FMCG</a><a href="#">Healthcare</a>
+            <a href="#">Education</a><a href="#">Hospitality</a>
+          </div>
+        </div>
+        <a class="nav-link" href="#">About</a>
+        <a class="nav-link" href="#">Contact</a>
+      </nav>
+
+      <a class="cta cta--desktop" href="#">Service Request <span aria-hidden="true">→</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-panel" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile navigation uses the same links as the desktop navigation in accordion form. -->
+    <div class="mobile-panel" id="mobile-panel" hidden>
+      <div class="mobile-links">
+        <button class="mobile-accordion" type="button" aria-expanded="false" aria-controls="mobile-solutions">
+          Solutions <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="mobile-submenu" id="mobile-solutions" hidden>
+          <a href="#">ERP Overview</a><a href="#">Accounting</a><a href="#">HR &amp; Payroll</a>
+          <a href="#">Networking &amp; Wireless</a><a href="#">Servers &amp; Storage</a>
+          <a href="#">Cybersecurity</a><a href="#">Network Security &amp; Firewall</a>
+          <a href="#">Website Development</a><a href="#">Mobile Applications</a>
+        </div>
+        <button class="mobile-accordion" type="button" aria-expanded="false" aria-controls="mobile-industries">
+          Industries <span class="plus" aria-hidden="true"></span>
+        </button>
+        <div class="mobile-submenu" id="mobile-industries" hidden>
+          <a href="#">Logistics</a><a href="#">Engineering &amp; Construction</a><a href="#">Oil &amp; Gas</a>
+          <a href="#">Real Estate</a><a href="#">Retail &amp; FMCG</a><a href="#">Healthcare</a>
+          <a href="#">Education</a><a href="#">Hospitality</a>
+        </div>
+        <a class="mobile-link" href="#">About</a>
+        <a class="mobile-link" href="#">Contact</a>
+        <a class="cta cta--mobile" href="#">Service Request <span aria-hidden="true">→</span></a>
+        <small class="mobile-secondary">Careers</small>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Full-bleed landing hero: the overlay preserves contrast over the moving background. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <video class="hero-video" autoplay muted loop playsinline aria-hidden="true">
+        <source src="assets/Technology_Business_Background_Loop_preview_1931107.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content" data-reveal="up">
+        <p class="stage-label">OASIS TECH SOLUTIONS</p>
+        <h1 id="hero-title">Technology that keeps your business moving.</h1>
+        <p class="hero-description">End-to-end technology solutions across ERP, infrastructure, cybersecurity and digital.</p>
+        <a class="cta hero-cta" href="#services">Explore Solutions <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+    <!-- Services overview: four core offerings with direct paths into each solution area. -->
+    <section class="services" id="services" aria-labelledby="services-title">
+      <div class="services-intro" data-reveal="up">
+        <p class="stage-label">OUR SERVICES</p>
+        <h2 id="services-title">Technology built<br>around your business.</h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card service-card--erp" data-reveal="up" style="--reveal-delay: 100ms;">
+          <p class="service-number">01</p>
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img"><rect x="7" y="9" width="34" height="28" rx="2"></rect><path d="M7 17h34M15 25h7M15 31h12M31 25h4M31 31h4"></path></svg>
+          </div>
+          <h3>ERP</h3>
+          <p>Bring your business operations together. Manage finance, people, sales, inventory and more from one connected platform.</p>
+          <ul class="service-list">
+            <li>Accounting</li><li>HR &amp; Payroll</li><li>Sales &amp; CRM</li>
+          </ul>
+          <a href="#" class="service-link">Explore ERP <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="service-card service-card--infrastructure" data-reveal="up" style="--reveal-delay: 220ms;">
+          <p class="service-number">02</p>
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img"><rect x="7" y="8" width="14" height="10" rx="1.5"></rect><rect x="27" y="8" width="14" height="10" rx="1.5"></rect><rect x="17" y="30" width="14" height="10" rx="1.5"></rect><path d="M14 18v6h20v6M34 18v6M14 24h20"></path></svg>
+          </div>
+          <h3>IT Infrastructure</h3>
+          <p>Build a reliable foundation for your business. Connect your teams, systems and locations with dependable infrastructure and networking.</p>
+          <ul class="service-list">
+            <li>Networking &amp; Wireless</li><li>Servers &amp; Storage</li><li>Disaster Recovery</li>
+          </ul>
+          <a href="#" class="service-link">Explore Infrastructure <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="service-card service-card--security" data-reveal="up" style="--reveal-delay: 100ms;">
+          <p class="service-number">03</p>
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img"><path d="M24 6l15 6v12c0 8-5.8 14.3-15 18-9.2-3.7-15-10-15-18V12l15-6z"></path><rect x="17" y="22" width="14" height="11" rx="2"></rect><path d="M20 22v-3a4 4 0 0 1 8 0v3M24 26v3"></path></svg>
+          </div>
+          <h3>Cybersecurity</h3>
+          <p>Protect what keeps your business running. Secure your systems, data and people with integrated cybersecurity and physical security solutions.</p>
+          <ul class="service-list">
+            <li>Network Security &amp; Firewall</li><li>CCTV</li><li>Access Control</li>
+          </ul>
+          <a href="#" class="service-link">Explore Security <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="service-card service-card--digital" data-reveal="up" style="--reveal-delay: 220ms;">
+          <p class="service-number">04</p>
+          <div class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 48 48" role="img"><rect x="8" y="10" width="32" height="24" rx="2"></rect><path d="M18 40h12M24 34v6M14 16h20M14 28l7-6 5 4 4-3 4 5"></path></svg>
+          </div>
+          <h3>Digital Solutions</h3>
+          <p>Build better digital experiences. Create websites, mobile applications and cloud solutions designed around your business needs.</p>
+          <ul class="service-list">
+            <li>Website Development</li><li>Mobile Applications</li><li>Cloud Email</li>
+          </ul>
+          <a href="#" class="service-link">Explore Digital <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+    <!-- Trust section: editable placeholder organisation names can be replaced with client logos later. -->
+    <section class="trust" aria-labelledby="trust-title" data-reveal="fade">
+      <p class="trust-kicker">TRUSTED PARTNERSHIPS</p>
+      <h2 id="trust-title">Technology trusted by organisations that keep Oman moving.</h2>
+      <div class="trust-split">
+        <div class="trust-copy">
+          <p class="stage-label">BUILT FOR BUSINESS-CRITICAL TECHNOLOGY</p>
+          <p>Oasis supports organisations across sectors including banking, energy, engineering, logistics and more.</p>
+        </div>
+        <div class="logo-marquee" aria-label="Oasis Tech Solutions clients">
+          <div class="logo-slideshow" aria-live="polite">
+            <div class="client-mark-grid"></div>
+            <div class="slideshow-controls">
+              <button class="slide-button slide-button--previous" type="button" aria-label="Previous client logo"><span aria-hidden="true"></span></button>
+              <span class="slide-counter">01 / 04</span>
+              <button class="slide-button slide-button--next" type="button" aria-label="Next client logo"><span aria-hidden="true"></span></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer contact block with direct phone and email links. -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="oasis-tech-logo.png" alt="Oasis Tech Solutions">
+        <p>Technology that keeps your business moving.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-column">
+          <p class="footer-label">SOLUTIONS</p>
+          <a href="#">ERP</a>
+          <a href="#">IT Infrastructure</a>
+          <a href="#">Cybersecurity</a>
+          <a href="#">Digital Solutions</a>
+        </div>
+        <div class="footer-column">
+          <p class="footer-label">COMPANY</p>
+          <a href="#">About Oasis</a>
+          <a href="#">Industries</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </div>
+      </nav>
+      <div class="footer-contact">
+        <p class="footer-label">CONTACT US</p>
+        <div class="contact-grid">
+          <div>
+            <span>Office</span>
+            <a href="tel:+96824231887">+968 24231887</a>
+          </div>
+          <div>
+            <span>GSM</span>
+            <a href="tel:+96879207782">+968 79207782</a>
+          </div>
+          <div>
+            <span>Email</span>
+            <a href="mailto:support@oasistecsolutions.com">support@oasistecsolutions.com</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Oasis Tech Solutions</span>
+      <span>Muscat, Sultanate of Oman</span>
+    </div>
+  </footer>
+  <script src="script.js?v=6"></script>
+</body>
+</html>
