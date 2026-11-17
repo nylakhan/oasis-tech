@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Oasis Tech Solutions navigation prototype">
   <title>Oasis Tech Solutions | Technology Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -28,15 +31,15 @@
             <div class="mega-columns">
               <section class="menu-column">
                 <h2>ERP</h2>
-                <a href="#">ERP Overview</a><a href="#">Accounting</a><a href="#">HR &amp; Payroll</a>
+                <a href="erp.html">ERP Overview</a><a href="#">Accounting</a><a href="#">HR &amp; Payroll</a>
                 <a href="#">Sales &amp; CRM</a><a href="#">Purchasing</a><a href="#">Inventory &amp; Warehouse</a>
                 <a href="#">Manufacturing</a><a href="#">Projects</a><a href="#">Asset Management</a>
               </section>
               <section class="menu-column">
-                <h2>IT Infrastructure</h2>
-                <a href="#">Networking &amp; Wireless</a><a href="#">Servers &amp; Storage</a>
-                <a href="#">Building-to-Building Connectivity</a><a href="#">Business Continuity &amp; Disaster Recovery</a>
-                <a href="#">IP Telephony</a>
+                <h2><a href="infrastructure.html">IT Infrastructure</a></h2>
+                <a href="wireless-networking.html">Networking &amp; Wireless</a><a href="servers-desktops-storage.html">Servers &amp; Storage</a>
+                <a href="building-to-building-bridging.html">Building-to-Building Connectivity</a><a href="disaster-recovery.html">Business Continuity &amp; Disaster Recovery</a>
+                <a href="telephone-automation.html">IP Telephony</a>
               </section>
               <section class="menu-column">
                 <h2>Security</h2>
@@ -78,8 +81,11 @@
           Solutions <span class="plus" aria-hidden="true"></span>
         </button>
         <div class="mobile-submenu" id="mobile-solutions" hidden>
-          <a href="#">ERP Overview</a><a href="#">Accounting</a><a href="#">HR &amp; Payroll</a>
-          <a href="#">Networking &amp; Wireless</a><a href="#">Servers &amp; Storage</a>
+          <a href="erp.html">ERP Overview</a><a href="#">Accounting</a><a href="#">HR &amp; Payroll</a>
+          <a href="infrastructure.html">IT Infrastructure</a>
+          <a href="wireless-networking.html">Networking &amp; Wireless</a><a href="servers-desktops-storage.html">Servers &amp; Storage</a>
+          <a href="building-to-building-bridging.html">Building-to-Building Connectivity</a>
+          <a href="disaster-recovery.html">Disaster Recovery</a><a href="telephone-automation.html">Telephone &amp; Automation</a>
           <a href="#">Cybersecurity</a><a href="#">Network Security &amp; Firewall</a>
           <a href="#">Website Development</a><a href="#">Mobile Applications</a>
         </div>
@@ -123,22 +129,24 @@
       <div class="services-layout">
         <div class="services-accent" aria-hidden="true"></div>
         <div class="service-grid">
-        <article class="service-card service-card--erp" data-reveal="up" style="--reveal-delay: 100ms;">
+        <a class="service-card service-card--erp" href="erp.html" aria-label="Explore ERP solutions" data-reveal="up" style="--reveal-delay: 100ms;">
           <p class="service-number">01</p>
           <h3>ERP</h3>
           <p>Bring your business operations together. Manage finance, people, sales, inventory and more from one connected platform.</p>
           <ul class="service-list">
             <li>Accounting</li><li>HR &amp; Payroll</li><li>Sales &amp; CRM</li>
           </ul>
-        </article>
-        <article class="service-card service-card--infrastructure" data-reveal="up" style="--reveal-delay: 220ms;">
+          <span class="service-arrow-cutout" aria-hidden="true"><span class="service-arrow"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></span>
+        </a>
+        <a class="service-card service-card--infrastructure" href="infrastructure.html" aria-label="Explore IT Infrastructure solutions" data-reveal="up" style="--reveal-delay: 220ms;">
           <p class="service-number">02</p>
           <h3>IT Infrastructure</h3>
           <p>Build a reliable foundation for your business. Connect your teams, systems and locations with dependable infrastructure and networking.</p>
           <ul class="service-list">
             <li>Networking &amp; Wireless</li><li>Disaster Recovery</li><li>Servers &amp; Storage</li>
           </ul>
-        </article>
+          <span class="service-arrow-cutout" aria-hidden="true"><span class="service-arrow"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></span>
+        </a>
         <article class="service-card service-card--security" data-reveal="up" style="--reveal-delay: 100ms;">
           <p class="service-number">03</p>
           <h3>Cybersecurity</h3>
@@ -146,14 +154,16 @@
           <ul class="service-list">
             <li>Network Security &amp; Firewall</li><li>CCTV</li><li>Access Control</li>
           </ul>
+          <span class="service-arrow-cutout" aria-hidden="true"><span class="service-arrow"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></span>
         </article>
         <article class="service-card service-card--digital" data-reveal="up" style="--reveal-delay: 220ms;">
           <p class="service-number">04</p>
           <h3>Digital Solutions</h3>
           <p>Build better digital experiences. Create websites, mobile applications and cloud solutions designed around your business needs.</p>
           <ul class="service-list">
-            <li>Website Development</li><li>Cloud Email</li><li>Mobile Applications</li>
+            <li>Website Development</li><li>Cloud Email</li><li>Mobile Applications</li><li>SEO Optimization</li>
           </ul>
+          <span class="service-arrow-cutout" aria-hidden="true"><span class="service-arrow"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg></span></span>
         </article>
         </div>
       </div>
@@ -190,8 +200,8 @@
       <nav class="footer-nav" aria-label="Footer navigation">
         <div class="footer-column">
           <p class="footer-label">SOLUTIONS</p>
-          <a href="#">ERP</a>
-          <a href="#">IT Infrastructure</a>
+          <a href="erp.html">ERP</a>
+          <a href="infrastructure.html">IT Infrastructure</a>
           <a href="#">Cybersecurity</a>
           <a href="#">Digital Solutions</a>
         </div>
@@ -226,6 +236,6 @@
       <span>Muscat, Sultanate of Oman</span>
     </div>
   </footer>
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=13"></script>
 </body>
 </html>
