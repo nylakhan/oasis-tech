@@ -267,6 +267,29 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  const cloudEmailAccordion = document.querySelector(".cloud-email-accordion");
+  if (cloudEmailAccordion) {
+    cloudEmailAccordion.querySelectorAll("article").forEach((article) => {
+      const button = article.querySelector("button");
+      const panel = article.querySelector("div");
+      button.addEventListener("click", () => {
+        const willOpen = button.getAttribute("aria-expanded") !== "true";
+        cloudEmailAccordion.querySelectorAll("article").forEach((item) => {
+          item.classList.remove("is-open");
+          item.querySelector("button").setAttribute("aria-expanded", "false");
+          item.querySelector("button span:last-child").textContent = "+";
+          item.querySelector("div").hidden = true;
+        });
+        if (willOpen) {
+          article.classList.add("is-open");
+          button.setAttribute("aria-expanded", "true");
+          button.querySelector("span:last-child").textContent = "×";
+          panel.hidden = false;
+        }
+      });
+    });
+  }
+
   const infrastructureExplorer = document.querySelector(".infra-service-layout");
   if (infrastructureExplorer) {
     const services = {
